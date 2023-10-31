@@ -23,6 +23,15 @@
 
 `1 charm + 1 thawing potion -> same charm (+1 corpse explosion)`
 
+`1 weapon + 1 identify Scroll + 1 thawing potion -> rare weapon of same type`
+
+`1 armour + 1 identify Scroll + 1 thawing potion -> rare armour of same type (also works on rings and amulets)`
+
+`1 weapon + 2 health potions -> duplicate item`
+
+`1 armour + 2 health potions -> duplicate item`
+
+`1 charm + 2 health potions -> duplicate item`
 
 * Allow hirelings to equip boots, belts, gloves, one ring and amulet.
 
