@@ -1,4 +1,4 @@
-**The mod pack will have all the features of PlugY, D2GL and SGD2FreeRes. But with D2mod by [sajonoso](https://github.com/sajonoso/d2mods), I just chose some features so they don't conflict with the mods mentioned above:**
+**The mod pack will have all the features of [PlugY](http://plugy.free.fr/en/index.html), [D2GL](https://github.com/bayaraa/d2gl) and [SGD2FreeRes](https://github.com/mir-diablo-ii-tools/SlashGaming-Diablo-II-Free-Resolution). But with [D2mod](https://sajonoso.github.io/d2mods/) by [sajonoso](https://github.com/sajonoso/d2mods), I just chose some features so they don't conflict with the mods mentioned above:**
 
 
 * Allows summoning grizzly and wolves at the same time.
